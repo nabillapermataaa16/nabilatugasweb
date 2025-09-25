@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RONAREO</title>
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #3e2723;
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      background-color: #4e342e;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+    }
+    header img {
+      height: 60px;
+      width: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav {
+      margin-top: 0;
+      background-color: #6d4c41;
+      padding: 10px;
+    }
+    nav a {
+      color: #fcfcfc;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 30px 20px;
+      margin: 20px;
+      background-color: #5d4037;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background-color: #6d4c41;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .product img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    .product .price {
+      color: #ffffff;
+      font-weight: bold;
+    }
+    .wa-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #3e2723;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .wa-btn:hover {
+      background-color: #6d4c41;
+    }
+    footer {
+      background-color: #4e342e;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.jpeg" alt="Logo Brownies">
+    <h1>Brownies Ronareo</h1>
+  </header>
+
+  <nav>
+    <a href="#produk">Produk</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Lumer di Lidah &amp; Bikin Nagih</h2>
+    <p>Brownies homemade dengan berbagai rasa dengan rasa yang autentik yang ngga bisa kamu tolak.</p>
+  </section>
+
+  <section id="produk">
+    <h2>Produk Kami</h2>
+    <div class="products">
+      <div class="product">
+        <img src="coklat 3.jpeg" alt="Brownie Coklat">
+        <h3>Brownie Coklat</h3>
+        <p class="price">Rp 3.000</p>
+      </div>
+      <div class="product">
+        <img src="matcha.jpeg" alt="Brownie Matcha">
+        <h3>Brownie Matcha</h3>
+        <p class="price">Rp 3.000</p>
+      </div>
+      <div class="product">
+        <img src="red velvet.jpeg" alt="Brownie Red Velvet">
+        <h3>Brownie Red Velvet</h3>
+        <p class="price">Rp 3.000</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>Brownies Ronareo adalah brownies homemade berkualitas.</p>
+    <p>Lembut, manisnya pas, dan selalu enak untuk setiap momen spesial Anda.</p>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <p>Hubungi kami langsung via WhatsApp dengan klik tombol di bawah ini:</p>
+    <a href="https://wa.me/qr/V5WH2VG5ZCNTD1" class="wa-btn" target="_blank">Chat WhatsApp</a>
+  </section>
+
+  <footer>
+    &copy; 2025 Brownies Ronareo. Semua Hak Dilindungi.
+  </footer>
+</body>
+</html>
